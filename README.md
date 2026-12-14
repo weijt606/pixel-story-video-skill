@@ -28,7 +28,7 @@ You get one share-ready MP4 (1920×1080) and three covers (landscape, 9:16, 3:4)
 
 ![Nine stills for The Little Prince: a fishing boat off Marseille at dawn in 1998, a silver bracelet engraved with two names lying in the net, a crashed plane in the Libyan desert at night in 1935, two men walking across the dunes at noon, the pilot in his flying helmet, a single red rose on a small round world among the stars with the French line typed above it, a desk in New York in 1942 with the city through the window, a twin-boom plane leaving Corsica over the sea in 1944, and the closing card](./assets/contact-sheet-little-prince.jpg)
 
-<sub>Stills drawn with the skill's pixel engine for this README. No characters or illustrations from the book are reproduced; the rose and the small world are original pixel art.</sub>
+<sub>Stills drawn with the skill's pixel engine for this README. No characters or illustrations from the book are reproduced; the rose and the small world are original pixel art. *Le Petit Prince* is a work by Antoine de Saint-Exupéry; this project is not affiliated with or endorsed by his estate or publishers.</sub>
 
 Nothing is sampled, licensed or traced:
 - **Picture:** drawn frame by frame in JavaScript into a 640×360 buffer.
