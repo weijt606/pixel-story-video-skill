@@ -9,7 +9,7 @@
       "name": "pixel-story-video",
       "source": "./",
       "description": "Make narrated Chinese pixel-art story videos (像素诗词 / 像素故事) with an original score and three covers per episode.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media"
     }
   ]

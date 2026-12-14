@@ -5,7 +5,7 @@
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111?style=flat-square)](./LICENSE)
-[![Skill version](https://img.shields.io/badge/skill-1.0.0-orange?style=flat-square)](./CHANGELOG.md)
+[![Skill version](https://img.shields.io/badge/skill-1.0.1-orange?style=flat-square)](./CHANGELOG.md)
 [![selftest](https://img.shields.io/github/actions/workflow/status/weijt606/pixel-story-video-skill/selftest.yml?branch=main&label=selftest&style=flat-square)](./.github/workflows/selftest.yml)
 
 > This README comes in two languages: **English** (this page, the default) and **[中文](./README.zh.md)**. Use the badges above to switch.
@@ -126,6 +126,8 @@ Full licence details are in [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md). 
 ## Responsible use
 
 - **Label AI content.** The narration is AI-synthesised. China's 《人工智能生成合成内容标识办法》 (in force since 2025-09-01) requires AI-generated audio and video to be labelled, and the EU AI Act has similar transparency duties. When you publish, tick the platform's AI-content declaration (抖音, B站, 视频号 and others all have one) or say so in the description. The skill reminds you at the end of every run.
+- **Model licence notice.** The IndexTTS-2 licence treats works made from its output as derivatives, which must say they are not endorsed by bilibili. Put one line in each video's description; it also serves as the AI label:
+  > 旁白由 AI（IndexTTS-2）合成。本作品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对本作品不背书、不担保、不承担责任。
 - **Voices.** The narrator is synthetic. Don't swap in a recording of a real person without their consent.
 - **Facts.** Hooks use only publicly reported facts, and legends are marked 据说. The IndexTTS-2 licence also forbids generating false information.
 - **Pictures.** Hooks are drawn as generic pixel art: no logos, trademarks, real packaging text or recognisable likenesses.

@@ -4,7 +4,7 @@
 
 | Component | Where | Licence |
 |---|---|---|
-| Fusion Pixel Font (12px, zh_hans), © 2022 TakWolf, https://github.com/TakWolf/fusion-pixel-font | `skills/pixel-story-video/assets/template/assets/fonts/FusionPixel12-zh_hans.woff2` | SIL Open Font License 1.1 (full text in `OFL-FusionPixel.txt` next to the font) |
+| Fusion Pixel Font (12px, zh_hans), © 2022 TakWolf, https://github.com/TakWolf/fusion-pixel-font | `skills/pixel-story-video/assets/template/assets/fonts/FusionPixel12-zh_hans.woff2` | SIL Open Font License 1.1 (full text in `OFL-FusionPixel.txt` next to the font). The unmodified upstream release file, renamed only. Fusion Pixel merges glyphs from Ark Pixel (© TakWolf, OFL 1.1), Cubic 11 (free licence) and Galmuri (© Lee Minseo, OFL 1.1); their licences are in `fonts/LICENSES/` |
 
 Everything else in this repository is original and under the MIT licence in `LICENSE`: scripts, engine, templates,
 example episodes and the synthesised-music library.

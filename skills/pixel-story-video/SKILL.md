@@ -4,7 +4,7 @@ description: 生成像素故事视频 — make narrated pixel-art story videos i
 license: MIT
 compatibility: macOS on Apple silicon (IndexTTS-2 runs on MLX), Node 18+, ffmpeg, whisper.cpp; see references/setup.md
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   language_support: [zh]
   tools: [Read, Edit, Write, Grep, Glob, Bash]
 ---
@@ -89,7 +89,8 @@ Paths: `SK` is this skill's folder. The series folder holds shared tools and the
    - Check the face sits clear of the title, there's no black band at the top, and the title isn't clipped. Fix and re-run.
 9. **Report** as described under "What done means". Remind the user that the narration is AI-synthesised: in mainland
    China the 《人工智能生成合成内容标识办法》 requires AI-generated audio/video to be labelled, so tick the platform's
-   "AI 生成内容" declaration when publishing (see references/setup.md § compliance).
+   "AI 生成内容" declaration when publishing, and give them the one-line description disclaimer that the IndexTTS-2
+   licence asks for (both in references/setup.md § compliance).
 
 ### Batches: one agent per episode
 

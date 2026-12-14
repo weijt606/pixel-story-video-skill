@@ -5,7 +5,7 @@
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111?style=flat-square)](./LICENSE)
-[![Skill version](https://img.shields.io/badge/skill-1.0.0-orange?style=flat-square)](./CHANGELOG.md)
+[![Skill version](https://img.shields.io/badge/skill-1.0.1-orange?style=flat-square)](./CHANGELOG.md)
 [![selftest](https://img.shields.io/github/actions/workflow/status/weijt606/pixel-story-video-skill/selftest.yml?branch=main&label=selftest&style=flat-square)](./.github/workflows/selftest.yml)
 
 > This README comes in two languages: **[English](./README.md)** (the default) and **中文** (this page). Use the badges above to switch.
@@ -130,6 +130,8 @@ assets/                              # 本 README 用到的图片
 ## 合规使用
 
 - **标注 AI 内容。** 旁白是 AI 合成的。《人工智能生成合成内容标识办法》自 2025 年 9 月 1 日起施行，要求 AI 生成的音视频加标识；欧盟《人工智能法》也有类似的透明度义务。发布时请勾选平台的 AI 内容声明（抖音、B站、视频号等都有），或在简介里写明。skill 每次做完都会提醒。
+- **模型许可声明。** IndexTTS-2 的许可协议把用模型输出创作的作品算作衍生品，发布衍生品时要声明与原权利人无关、原权利人不背书。在每期视频的简介里加一句即可，同时也起到 AI 标识的作用：
+  > 旁白由 AI（IndexTTS-2）合成。本作品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对本作品不背书、不担保、不承担责任。
 - **声音。** 旁白音色是合成的。未经本人同意，不要换成真人的录音。
 - **事实。** 开场只用公开报道过的事实，传说类内容标「据说」。IndexTTS-2 的许可协议也禁止用它生成虚假信息。
 - **画面。** 开场画的都是通用的像素造型，不出现商标、真实包装上的文字，也不画能认出来的真人。

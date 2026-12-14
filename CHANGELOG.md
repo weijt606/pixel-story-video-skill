@@ -6,6 +6,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-14
+
+Fixes from an open-source compliance review.
+
+### Added
+
+- **Font component licences.** Fusion Pixel merges glyphs from Ark Pixel, Cubic 11 and Galmuri. Their licence files now ship in `fonts/LICENSES/`, as in the upstream release, and `THIRD_PARTY_NOTICES.md` records that the font file is the unmodified upstream release.
+- **IndexTTS-2 derivative notice.** The model licence counts works made from its output as derivatives, and these must state that they are not endorsed by the rights holder (§1.5, §4.1a). `references/setup.md`, both READMEs and the delivery step in `SKILL.md` now give a one-line description disclaimer that also serves as the AI label.
+
+### Fixed
+
+- `init_series.py` no longer tries to copy a `__pycache__` folder from the tools folder, which broke the CI self-test.
+
 ## [1.0.0] - 2026-12-14
 
 First public release, packaged from a forty-episode pixel-art poetry series.

@@ -1,6 +1,6 @@
 {
   "name": "pixel-story-video",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Make narrated Chinese pixel-art story videos (像素诗词 / 像素故事): a modern hook, the real story behind a poem, idiom or legend, hand-drawn 640x360 pixel art, an original synthesized score, IndexTTS-2 narration, and a share MP4 plus three covers per episode.",
   "author": { "name": "weijt606", "url": "https://github.com/weijt606" },
   "homepage": "https://github.com/weijt606/pixel-story-video-skill",

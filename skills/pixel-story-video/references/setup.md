@@ -60,6 +60,12 @@ episode. It is the only font the page uses.
   - using it to improve other AI models.
 
   Keep the narration factual: the storytelling rules (true dates and numbers, 据说 for legends) serve this too.
+  The licence counts works created from the model's output as derivatives (§1.5). Anyone publishing a derivative must
+  state that it is not endorsed by the original rights holder (§4.1a). One line in the video description covers both
+  that and the AI label:
+
+  > 旁白由 AI（IndexTTS-2）合成。本作品对原模型所作的任何改动与原模型原始权利人无关，原始权利人对本作品不背书、不担保、不承担责任。
+
 - **The narrator's voice is synthetic.** The reference clips come from Kokoro (Apache-2.0) voices, so no real person's
   voice is cloned. Don't swap in a recording of a real person without their consent.
 - **AI content labelling.** In mainland China the 《人工智能生成合成内容标识办法》 (in force since 2025-09-01) requires
