@@ -1,6 +1,6 @@
 # pixel-story-video-skill
 
-![Six landscape covers made with this skill, pixel-art portraits of Chinese poets with the poem title in a vertical column: 水调歌头 (苏轼, a moonlit terrace), 将进酒 (李白, old, under the moon), 赋得古原草送别 (白居易, a green plain), 望岳 (杜甫, 泰山 by day), 送柴侍御 (王昌龄, night peaks by a river) and 泊船瓜洲 (王安石, a moonlit river)](./assets/covers-banner.png)
+![Six landscape covers made with this skill: pixel-art portraits of the Chinese poets Su Shi on a moonlit terrace, an old Li Bai under the moon, Bai Juyi on a green plain, Du Fu before Mount Tai by day, Wang Changling by night peaks over a river, and Wang Anshi on a moonlit river, each with the poem title in a vertical column](./assets/covers-banner.png)
 
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
@@ -10,22 +10,25 @@
 
 > This README comes in two languages: **English** (this page, the default) and **[中文](./README.zh.md)**. Use the badges above to switch.
 
-> **One goal: let a thousand-year-old line land again, in two minutes of pixel art.**
+> **One goal: let a line written long ago land again, in two minutes of pixel art.**
 
-An agent skill that makes narrated Chinese story videos in hand-drawn pixel art: a classical poem, an idiom, a moment from history, a legend.
+An agent skill that makes short narrated story videos in hand-drawn pixel art: a poem, a famous line, a moment from history, a legend.
 
-Every episode has the same shape:
-1. A modern event everyone recognises opens the video (night-climbing 泰山, the 2020 aid boxes printed with 山川异域，风月同天, the 春运 rush home).
-2. A match cut carries the picture back to the real person and what was at stake.
-3. The original text is recited and typed onto the screen, line by line.
-4. The narration says what the text leaves unsaid.
-5. A quiet 感悟 card closes the episode.
+Every episode has the same shape. Here it is with a story English readers know:
+
+1. **A modern event everyone recognises.** Every June, graduation speeches and yearbooks quote *"I took the one less traveled by, and that has made all the difference."*
+2. **A match cut back to the real people.** A wood near Dymock, England, 1914. Robert Frost walks with his friend Edward Thomas, who can never decide which path to take and always regrets the one he chose.
+3. **The original, recited and typed onto the screen line by line.** "The Road Not Taken" (1915): two roads, worn "really about the same".
+4. **What the text leaves unsaid.** Frost meant the poem as a gentle joke about his friend. Thomas read it as a rebuke. That summer he chose his own road: he enlisted, and was killed at Arras in April 1917.
+5. **A quiet closing card** with one thought to take away.
 
 You get one share-ready MP4 (1920×1080) and three covers (landscape, 9:16, 3:4).
 
-![Sixteen frames from the 望岳 episode: night-climbers' headlamps zigzagging up 泰山, three young people in rented army coats waiting for sunrise, a phone photo of the summit, the exam list in 洛阳, the young 杜甫 at the foot of the mountain, the poem lines typed over the landscape, his face, the clouds, a lamplit room in his later years, the 感悟 card and the end card with the poem in vertical columns](./assets/contact-sheet-wangyue.jpg)
+> **Language today:** narration, on-screen text and the pronunciation check are built for Mandarin, so the episodes it makes are in Chinese. The images below are real episodes from 像素诗词 (Pixel Poems), a forty-episode series on Chinese classical poetry. The storytelling format itself is not tied to a language; English narration is not supported yet.
 
-<sub>A real episode, 杜甫《望岳》 (123 s), made with this skill. Its script is in [`examples/specs/wangyue.json`](./examples/specs/wangyue.json).</sub>
+![Sixteen frames from the 望岳 (Gazing at Mount Tai) episode: night-climbers' headlamps zigzagging up the mountain, three young people in rented army coats waiting for sunrise, a phone photo of the summit, the exam results in Luoyang, the young poet Du Fu at the foot of the mountain, the poem lines typed over the landscape, his face, the clouds, a lamplit room in his later years, the closing card and the end card with the poem in vertical columns](./assets/contact-sheet-wangyue.jpg)
+
+<sub>A real episode, Du Fu's 望岳 "Gazing at Mount Tai" (123 s), made with this skill. It opens on the modern craze for climbing Mount Tai overnight to see the sunrise. Its script is in [`examples/specs/wangyue.json`](./examples/specs/wangyue.json).</sub>
 
 Nothing is sampled, licensed or traced:
 - **Picture:** drawn frame by frame in JavaScript into a 640×360 buffer.
@@ -33,7 +36,7 @@ Nothing is sampled, licensed or traced:
 - **Narrator:** IndexTTS-2 speaking with a synthetic reference voice, so no real person's voice is cloned. Every take is transcribed back with Whisper and checked syllable by syllable, polyphones included.
 - **Render:** [HyperFrames](https://www.npmjs.com/package/hyperframes).
 
-The format was worked out over a forty-episode series (像素诗词). Two of those episodes ship as full examples.
+The format was worked out over that forty-episode series. Two of its episodes ship as full examples.
 
 ## Quick start
 
@@ -45,7 +48,7 @@ The skill is a folder of markdown rules plus scripts (`SKILL.md`, `references/`,
 /plugin install pixel-story-video --marketplace weijt606/pixel-story-video-skill
 ```
 
-Then call `/pixel-story-video`, or just ask: "做一期像素诗词，讲《静夜思》", "再做三首", "turn 卧薪尝胆 into a pixel story video".
+Then call `/pixel-story-video`, or just ask: "make a pixel poem video about Li Bai's Quiet Night Thought", "make three more", "turn the story of the Trojan Horse into a pixel story video". You can ask in English; the episode comes out narrated in Mandarin.
 
 **Codex, Cursor, Gemini CLI and other agents, one step with the GitHub CLI** (gh 2.90 or newer):
 
@@ -80,12 +83,12 @@ For a batch, agents that support sub-agents build episodes in parallel. Locks ma
 
 | Spec | What it shows |
 |---|---|
-| [`examples/specs/wangyue.json`](./examples/specs/wangyue.json) | 杜甫《望岳》: an eight-line poem with polyphone stand-ins (扶 for 夫, 层 for 曾), inline pinyin for 了 (liǎo), place tags, the score's swell and the cover |
-| [`examples/specs/woxin.json`](./examples/specs/woxin.json) | 卧薪尝胆: a story with no original text, so the end card shows the title only |
+| [`examples/specs/wangyue.json`](./examples/specs/wangyue.json) | Du Fu, "Gazing at Mount Tai": an eight-line poem with spoken stand-ins for characters that have more than one reading, inline pinyin, place tags, the score's swell and the cover |
+| [`examples/specs/woxin.json`](./examples/specs/woxin.json) | 卧薪尝胆 "sleeping on brushwood, tasting gall", the king who spent years in humiliation planning his comeback: a story with no original text, so the end card shows the title only |
 
 The two complete episode sources, picture code and score included, are in [`skills/pixel-story-video/assets/examples/`](./skills/pixel-story-video/assets/examples/):
-- `ep20-jiangnan` (杜甫《江南逢李龟年》), the model episode;
-- `ep38-wangyue`, a modern-hook episode.
+- `ep20-jiangnan` (Du Fu meeting an old court singer in the south, decades after the empire fell), the model episode;
+- `ep38-wangyue` ("Gazing at Mount Tai"), a modern-hook episode.
 
 ## Repository layout
 
@@ -142,6 +145,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md). New scene techniques, hooks that worke
 MIT, see [LICENSE](./LICENSE). The bundled Fusion Pixel font is under the SIL Open Font License 1.1.
 
 ## What's new
+
+**1.0.1**: bundled the font's component licences and added the IndexTTS-2 notice for published videos.
 
 **1.0.0**: first public release.
 - Everything from spec to share MP4 and covers.
