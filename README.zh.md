@@ -1,6 +1,6 @@
 # pixel-story-video-skill
 
-![用这个 skill 做出的六张横版封面，像素风诗人肖像配竖排诗题：《水调歌头》苏轼（月下高台）、《将进酒》李白（老年，月下）、《赋得古原草送别》白居易（青青原野）、《望岳》杜甫（白天的泰山）、《送柴侍御》王昌龄（夜里的江边群山）、《泊船瓜洲》王安石（月下江面）](./assets/covers-banner.png)
+![用这个 skill 做出的三张横版封面，像素风诗人肖像配竖排诗题：《将进酒》李白（老年，月下）、《望岳》杜甫（白天的泰山）、《泊船瓜洲》王安石（月下江面）](./assets/covers-banner-zh.png)
 
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
@@ -24,7 +24,7 @@
 
 交付物是一个可以直接上传的 MP4（1920×1080），以及横版、9:16、3:4 三张封面。
 
-![《望岳》一期的十六帧：夜爬泰山的头灯沿山路蜿蜒而上、三个穿租来军大衣的年轻人等日出、山顶手机拍照、洛阳放榜、少年杜甫站在山脚、诗句打在山景上、他的脸、云海、晚年油灯下的屋子、感悟卡和竖排全诗的片尾卡](./assets/contact-sheet-wangyue.jpg)
+![《望岳》一期的八帧：夜爬泰山的头灯沿山路蜿蜒而上、日出时的泰山、少年杜甫站在山脚、阳光下的山景、云海上的杜甫、晚年的杜甫、今天夜爬泰山的年轻人，以及竖排全诗的片尾卡](./assets/contact-sheet-wangyue-zh.jpg)
 
 <sub>真实成片：杜甫《望岳》（123 秒），用本 skill 制作。稿子见 [`examples/specs/wangyue.json`](./examples/specs/wangyue.json)。</sub>
 

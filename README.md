@@ -1,6 +1,6 @@
 # pixel-story-video-skill
 
-![Six landscape covers made with this skill: pixel-art portraits of the Chinese poets Su Shi on a moonlit terrace, an old Li Bai under the moon, Bai Juyi on a green plain, Du Fu before Mount Tai by day, Wang Changling by night peaks over a river, and Wang Anshi on a moonlit river, each with the poem title in a vertical column](./assets/covers-banner.png)
+![The three covers each episode ships with, drawn for The Little Prince: landscape, 9:16 and 3:4, each with a pixel-art portrait of a 1930s pilot in a leather flying helmet with goggles pushed up, under a night sky, and the title THE LITTLE PRINCE](./assets/covers-banner-en.png)
 
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
@@ -24,11 +24,11 @@ Every episode has the same shape. Here it is with *The Little Prince*:
 
 You get one share-ready MP4 (1920×1080) and three covers (landscape, 9:16, 3:4).
 
-> **Language today:** narration, on-screen text and the pronunciation check are built for Mandarin, so the episodes it makes are in Chinese. The images below are real episodes from 像素诗词 (Pixel Poems), a forty-episode series on Chinese classical poetry. The storytelling format itself is not tied to a language; English narration is not supported yet.
+> **Language today:** narration, on-screen text and the pronunciation check are built for Mandarin, so the finished episodes it makes are in Chinese (the format was worked out over 像素诗词, a forty-episode series on Chinese classical poetry). The *Little Prince* pictures on this page were drawn with the skill's own pixel engine and cover layout, with English text, to show the format; they are stills, not a narrated episode. English narration is not supported yet.
 
-![Sixteen frames from the 望岳 (Gazing at Mount Tai) episode: night-climbers' headlamps zigzagging up the mountain, three young people in rented army coats waiting for sunrise, a phone photo of the summit, the exam results in Luoyang, the young poet Du Fu at the foot of the mountain, the poem lines typed over the landscape, his face, the clouds, a lamplit room in his later years, the closing card and the end card with the poem in vertical columns](./assets/contact-sheet-wangyue.jpg)
+![Nine stills for The Little Prince: a fishing boat off Marseille at dawn in 1998, a silver bracelet engraved with two names lying in the net, a crashed plane in the Libyan desert at night in 1935, two men walking across the dunes at noon, the pilot in his flying helmet, a single red rose on a small round world among the stars with the French line typed above it, a desk in New York in 1942 with the city through the window, a twin-boom plane leaving Corsica over the sea in 1944, and the closing card](./assets/contact-sheet-little-prince.jpg)
 
-<sub>A real episode, Du Fu's 望岳 "Gazing at Mount Tai" (123 s), made with this skill. It opens on the modern craze for climbing Mount Tai overnight to see the sunrise. Its script is in [`examples/specs/wangyue.json`](./examples/specs/wangyue.json).</sub>
+<sub>Stills drawn with the skill's pixel engine for this README. No characters or illustrations from the book are reproduced; the rose and the small world are original pixel art.</sub>
 
 Nothing is sampled, licensed or traced:
 - **Picture:** drawn frame by frame in JavaScript into a 640×360 buffer.
