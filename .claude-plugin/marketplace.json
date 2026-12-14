@@ -1,0 +1,16 @@
+{
+  "name": "pixel-story-video",
+  "owner": { "name": "weijt606", "url": "https://github.com/weijt606" },
+  "metadata": {
+    "description": "Narrated Chinese pixel-art story videos, from script to share MP4 and covers."
+  },
+  "plugins": [
+    {
+      "name": "pixel-story-video",
+      "source": "./",
+      "description": "Make narrated Chinese pixel-art story videos (像素诗词 / 像素故事) with an original score and three covers per episode.",
+      "version": "1.0.0",
+      "category": "media"
+    }
+  ]
+}

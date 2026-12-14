@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+*-workspace/
+.claude/settings.local.json
+# never commit generated episodes, renders, voice or model files
+**/output/
+**/voice/
+**/snap/
+**/.hyperframes/
+*.mp4
+*.wav
+*.bin
+*.pth
+*.safetensors
