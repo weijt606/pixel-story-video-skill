@@ -2,6 +2,7 @@
 # Self-test that needs no GPU, voice model or browser: every script parses, the example specs scaffold into
 # episodes, each builds with estimated timings, and the picture code runs headless for every frame without errors.
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 cd "$(dirname "$0")/.."
 SK=skills/pixel-story-video
 echo "== python parses"

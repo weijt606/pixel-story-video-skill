@@ -12,6 +12,7 @@ a = ap.parse_args(); D = os.path.abspath(a.dir); os.makedirs(D, exist_ok=True)
 import filecmp
 for f in os.listdir(os.path.join(SK, 'assets', 'series')):
     src, dst = os.path.join(SK, 'assets', 'series', f), os.path.join(D, f)
+    if not os.path.isfile(src) or f.startswith('.'): continue        # skip __pycache__, .DS_Store
     if os.path.exists(dst) and not filecmp.cmp(src, dst, shallow=False):
         shutil.copy(dst, dst + '.bak'); print('  updated %s (old copy kept as %s.bak)' % (f, f))
     shutil.copy(src, dst)
