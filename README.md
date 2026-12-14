@@ -14,12 +14,12 @@
 
 An agent skill that makes short narrated story videos in hand-drawn pixel art: a poem, a famous line, a moment from history, a legend.
 
-Every episode has the same shape. Here it is with a story English readers know:
+Every episode has the same shape. Here it is with *The Little Prince*:
 
-1. **A modern event everyone recognises.** Every June, graduation speeches and yearbooks quote *"I took the one less traveled by, and that has made all the difference."*
-2. **A match cut back to the real people.** A wood near Dymock, England, 1914. Robert Frost walks with his friend Edward Thomas, who can never decide which path to take and always regrets the one he chose.
-3. **The original, recited and typed onto the screen line by line.** "The Road Not Taken" (1915): two roads, worn "really about the same".
-4. **What the text leaves unsaid.** Frost meant the poem as a gentle joke about his friend. Thomas read it as a rebuke. That summer he chose his own road: he enlisted, and was killed at Arras in April 1917.
+1. **A modern event everyone recognises.** 1998, off Marseille: a fisherman hauls up his net and finds a silver bracelet engraved with two names, Antoine de Saint-Exupéry and his wife Consuelo.
+2. **A match cut back to the real person.** The bracelet glints, and we are in the Libyan desert in 1935. Saint-Exupéry's plane has crashed in the sand. He and his mechanic walk for days without water until a Bedouin finds them.
+3. **The original, recited and typed onto the screen line by line.** *"On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux."* One sees clearly only with the heart; what is essential is invisible to the eye.
+4. **What the text leaves unsaid.** He wrote the book in New York in 1942, in exile, far from occupied France: a pilot stranded in the desert, a rose left behind on a small planet. On 31 July 1944 he took off from Corsica on a reconnaissance flight and never came back. The book ends with the little prince vanishing too.
 5. **A quiet closing card** with one thought to take away.
 
 You get one share-ready MP4 (1920×1080) and three covers (landscape, 9:16, 3:4).
