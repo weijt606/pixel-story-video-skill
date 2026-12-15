@@ -4,7 +4,7 @@ description: 生成像素故事视频 — make narrated pixel-art story videos i
 license: MIT
 compatibility: macOS on Apple silicon (IndexTTS-2 runs on MLX), Node 18+, ffmpeg, whisper.cpp; see references/setup.md
 metadata:
-  version: 1.0.1
+  version: 1.0.2
   language_support: [zh]
   tools: [Read, Edit, Write, Grep, Glob, Bash]
 ---

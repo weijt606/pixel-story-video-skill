@@ -6,6 +6,16 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-15
+
+Documentation only. The skill's files are unchanged from 1.0.1.
+
+### Changed
+
+- **English README.** It walks through the format with *The Little Prince*: the bracelet found off Marseille in 1998, the 1935 desert crash, the line *"L'essentiel est invisible pour les yeux"*, and the last flight from Corsica in 1944. Its images are stills of that story, drawn with the skill's pixel engine and cover layout. A note makes clear that episodes are narrated in Mandarin today, and that the README is not affiliated with the author's estate.
+- **Chinese README.** It keeps the 像素诗词 example with fewer images: three covers instead of six, and eight frames of 《望岳》 instead of sixteen.
+- **LICENSE** is the plain MIT text, so GitHub detects it. The font notice it used to carry is in `THIRD_PARTY_NOTICES.md` and both READMEs.
+
 ## [1.0.1] - 2026-12-14
 
 Fixes from an open-source compliance review.

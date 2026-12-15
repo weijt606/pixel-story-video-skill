@@ -5,7 +5,7 @@
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111?style=flat-square)](./LICENSE)
-[![Skill version](https://img.shields.io/badge/skill-1.0.1-orange?style=flat-square)](./CHANGELOG.md)
+[![Skill version](https://img.shields.io/badge/skill-1.0.2-orange?style=flat-square)](./CHANGELOG.md)
 [![selftest](https://img.shields.io/github/actions/workflow/status/weijt606/pixel-story-video-skill/selftest.yml?branch=main&label=selftest&style=flat-square)](./.github/workflows/selftest.yml)
 
 > This README comes in two languages: **English** (this page, the default) and **[中文](./README.zh.md)**. Use the badges above to switch.
@@ -145,6 +145,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md). New scene techniques, hooks that worke
 MIT, see [LICENSE](./LICENSE). The bundled Fusion Pixel font is under the SIL Open Font License 1.1.
 
 ## What's new
+
+**1.0.2**: an English walkthrough with *The Little Prince*, with new images.
 
 **1.0.1**: bundled the font's component licences and added the IndexTTS-2 notice for published videos.
 

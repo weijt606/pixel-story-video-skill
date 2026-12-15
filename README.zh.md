@@ -5,7 +5,7 @@
 [![English](https://img.shields.io/badge/README-English-1f6feb?style=flat-square)](./README.md)
 [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-15803d?style=flat-square)](./README.zh.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111111?style=flat-square)](./LICENSE)
-[![Skill version](https://img.shields.io/badge/skill-1.0.1-orange?style=flat-square)](./CHANGELOG.md)
+[![Skill version](https://img.shields.io/badge/skill-1.0.2-orange?style=flat-square)](./CHANGELOG.md)
 [![selftest](https://img.shields.io/github/actions/workflow/status/weijt606/pixel-story-video-skill/selftest.yml?branch=main&label=selftest&style=flat-square)](./.github/workflows/selftest.yml)
 
 > This README comes in two languages: **[English](./README.md)** (the default) and **中文** (this page). Use the badges above to switch.
@@ -146,6 +146,10 @@ assets/                              # 本 README 用到的图片
 代码以 MIT 发布，见 [LICENSE](./LICENSE)。随附的 Fusion Pixel 字体采用 SIL Open Font License 1.1。
 
 ## 更新
+
+**1.0.2**：英文 README 改用《小王子》作示例；中文 README 精简配图。
+
+**1.0.1**：补齐字体的组件许可，加入发布视频时用的 IndexTTS-2 声明。
 
 **1.0.0**：首次公开发布。
 
